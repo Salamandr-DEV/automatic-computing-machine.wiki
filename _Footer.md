@@ -1,0 +1,1 @@
+![myimage](https://yadi.sk/i/D6X5RwV1zpBcCQ)
